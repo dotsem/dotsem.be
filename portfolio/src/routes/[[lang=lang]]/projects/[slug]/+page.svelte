@@ -71,11 +71,11 @@
 							<SidebarLink href="https://github.com/{repoPath}" external>{repoLabel}</SidebarLink>
 						{/each}
 					{:else}
-						<SidebarLink href="https://github.com/{data.metadata.repo}" external
-							>{data.metadata.repo.includes('/')
+						<SidebarLink href="https://github.com/{data.metadata.repo}" external>
+							{data.metadata.repo.includes('/')
 								? data.metadata.repo.split('/')[1]
-								: data.metadata.repo}</SidebarLink
-						>
+								: data.metadata.repo}
+						</SidebarLink>
 					{/if}
 				</LeftSidebarContent>
 			{/if}

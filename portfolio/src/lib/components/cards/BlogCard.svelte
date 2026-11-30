@@ -97,8 +97,9 @@
 
 			<span
 				class="call-to-action absolute right-0 bottom-0 left-0 bg-primary text-center text-xl font-bold text-primary-foreground md:rounded-tl-xl"
-				>{card_read_blog()}</span
 			>
+				{card_read_blog()}
+			</span>
 		</div>
 	</Card.Root>
 </a>

@@ -33,9 +33,9 @@
 		{m.error_404_description()}
 	</p>
 	<div class="flex flex-col gap-2 md:flex-row">
-		<Button class="w-full md:w-auto" onclick={() => window.history.back()}
-			>{m.error_404_back()}</Button
-		>
+		<Button class="w-full md:w-auto" onclick={() => window.history.back()}>
+			{m.error_404_back()}
+		</Button>
 		<Button class="w-full md:w-auto" variant="outline" href="/">{m.error_404_button()}</Button>
 	</div>
 </section>

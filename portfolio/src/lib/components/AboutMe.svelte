@@ -43,8 +43,10 @@
 							title={section.title}
 							icon={section.icon}
 							class="last:md:col-span-2 last:lg:col-span-1"
-							delay={delays[index] ?? index * 100}>{section.content}</InfoCard
+							delay={delays[index] ?? index * 100}
 						>
+							{section.content}
+						</InfoCard>
 					{/each}
 				</div>
 			{/snippet}

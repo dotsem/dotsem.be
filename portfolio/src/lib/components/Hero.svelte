@@ -53,9 +53,9 @@
 			<EntryAnimation type="slide-up" delay={400}>
 				<div class="flex justify-center gap-4 sm:justify-end">
 					<Button size="lg" class="px-8 font-bold" href="#profile">{hero_button_main()}</Button>
-					<Button size="lg" class="px-8 font-bold" href="#contact" variant="outline"
-						>{hero_button_secondary()}</Button
-					>
+					<Button size="lg" class="px-8 font-bold" href="#contact" variant="outline">
+						{hero_button_secondary()}
+					</Button>
 				</div>
 			</EntryAnimation>
 		</div>
