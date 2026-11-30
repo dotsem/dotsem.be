@@ -1,5 +1,4 @@
 import { mdsvex } from 'mdsvex';
-import rehypeSlug from 'rehype-slug';
 import adapter from '@sveltejs/adapter-netlify';
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { paraglideVitePlugin } from '@inlang/paraglide-js';
@@ -11,8 +10,9 @@ import { defineConfig } from 'vite';
 export default defineConfig({
 	plugins: [
 		tailwindcss(),
+		...mdsvex({ extensions: ['.svx'], heading_ids: true }),
 		sveltekit({
-			preprocess: [vitePreprocess(), mdsvex({ extensions: ['.svx'], rehypePlugins: [rehypeSlug] })],
+			preprocess: [vitePreprocess()],
 			extensions: ['.svelte', '.svx'],
 			adapter: adapter()
 		}),
