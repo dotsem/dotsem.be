@@ -184,8 +184,10 @@
 								<a
 									href={emailHref}
 									rel="external"
-									class="text-neutral-900 no-underline hover:underline">{emailText}</a
+									class="text-neutral-900 no-underline hover:underline"
 								>
+									{emailText}
+								</a>
 							{:else}
 								<span class="text-neutral-900">cv [at] dotsem.be</span>
 							{/if}
@@ -193,19 +195,23 @@
 						<ListItem icon="fa-brands fa-linkedin">
 							<a
 								href="https://www.linkedin.com/in/sem-van-broekhoven/"
-								class="text-neutral-900 no-underline hover:underline">Sem Van Broekhoven</a
+								class="text-neutral-900 no-underline hover:underline"
 							>
+								Sem Van Broekhoven
+							</a>
 						</ListItem>
 						<ListItem icon="fa-brands fa-github">
 							<a
 								href="https://github.com/dotsem"
-								class="text-neutral-900 no-underline hover:underline">github.com/dotsem</a
+								class="text-neutral-900 no-underline hover:underline"
 							>
+								github.com/dotsem
+							</a>
 						</ListItem>
 						<ListItem icon="fa-solid fa-globe">
-							<a href="https://dotsem.be" class="text-neutral-900 no-underline hover:underline"
-								>dotsem.be</a
-							>
+							<a href="https://dotsem.be" class="text-neutral-900 no-underline hover:underline">
+								dotsem.be
+							</a>
 						</ListItem>
 					</ul>
 				</Section>

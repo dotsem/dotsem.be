@@ -69,12 +69,12 @@
 				</div>
 			</CardHeader>
 			<CardFooter class="flex flex-wrap justify-end gap-2 md:gap-4">
-				<Button variant="ghost" onclick={declineAllCookies} class="w-full md:w-auto"
-					>{m.consent_decline()}</Button
-				>
-				<Button variant="outline" onclick={acceptNecessaryCookies} class="w-full md:w-auto"
-					>{m.consent_necessary()}</Button
-				>
+				<Button variant="ghost" onclick={declineAllCookies} class="w-full md:w-auto">
+					{m.consent_decline()}
+				</Button>
+				<Button variant="outline" onclick={acceptNecessaryCookies} class="w-full md:w-auto">
+					{m.consent_necessary()}
+				</Button>
 				<Button onclick={acceptAllCookies} class="w-full md:w-auto">{m.consent_accept()}</Button>
 			</CardFooter>
 		</Card>

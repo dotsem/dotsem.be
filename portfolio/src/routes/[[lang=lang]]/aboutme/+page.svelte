@@ -112,15 +112,18 @@
 			<Button
 				class="w-full"
 				href="https://thomasmore.be/nl/opleidingen/professionele-bachelor/toegepaste-informatica/digital-innovation/geel/basistraject"
-				>{m.di_button()}</Button
 			>
+				{m.di_button()}
+			</Button>
 		</div>
 		<div class="flex-1">
 			<Button
 				class="w-full"
 				variant="outline"
-				href="https://github.com/Thomas-More-Digital-Innovation">{m.di_button_secondary()}</Button
+				href="https://github.com/Thomas-More-Digital-Innovation"
 			>
+				{m.di_button_secondary()}
+			</Button>
 		</div>
 	</div>
 </TextWithImageContainer>
@@ -191,8 +194,10 @@
 				href="https://www.linkedin.com/in/sem-van-broekhoven/"
 				target="_blank"
 				rel="noopener noreferrer"
-				variant="outline">{m.about_cv_button_secondary()}</Button
+				variant="outline"
 			>
+				{m.about_cv_button_secondary()}
+			</Button>
 		</div>
 	</div>
 </TextWithImageContainer>

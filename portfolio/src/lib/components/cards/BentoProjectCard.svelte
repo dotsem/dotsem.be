@@ -56,8 +56,10 @@
 				<Card.Title
 					class="{variant === 'full' || variant === 'wide'
 						? 'text-3xl'
-						: 'text-xl'} font-bold tracking-tight">{project.title}</Card.Title
+						: 'text-xl'} font-bold tracking-tight"
 				>
+					{project.title}
+				</Card.Title>
 				<Card.Description
 					class="{variant === 'normal'
 						? 'line-clamp-4'

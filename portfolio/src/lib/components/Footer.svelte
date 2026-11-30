@@ -15,9 +15,9 @@
 		<p>{footer_copyright({ year: new Date().getFullYear() })}</p>
 		<p>
 			{footer_credits()}
-			<a href={resolve(i18n.resolveRoute('/aboutme', currentLang))} class="font-bold"
-				>Sem Van Broekhoven</a
-			>
+			<a href={resolve(i18n.resolveRoute('/aboutme', currentLang))} class="font-bold">
+				Sem Van Broekhoven
+			</a>
 		</p>
 	</div>
 	<div class="flex flex-col justify-center gap-2">
@@ -31,9 +31,9 @@
 			<a href={resolve(i18n.resolveRoute('/cookies', currentLang))}>Cookies</a>
 			<a href={resolve(i18n.resolveRoute('/privacy', currentLang))}>Privacy</a>
 			<!-- full page load: the feed is an XML endpoint, not a SvelteKit page -->
-			<a href={resolve(i18n.resolveRoute('/blog/rss.xml', currentLang))} data-sveltekit-reload
-				>RSS</a
-			>
+			<a href={resolve(i18n.resolveRoute('/blog/rss.xml', currentLang))} data-sveltekit-reload>
+				RSS
+			</a>
 		</div>
 	</div>
 

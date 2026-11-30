@@ -26,8 +26,9 @@
 		{#if validVersion(version)}
 			<span
 				class="rounded-md border border-secondary/30 bg-secondary/10 px-2 py-0.5 font-mono text-sm text-secondary"
-				>{version}</span
 			>
+				{version}
+			</span>
 		{/if}
 	</div>
 	<h1
