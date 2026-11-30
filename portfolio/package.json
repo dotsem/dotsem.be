@@ -38,7 +38,7 @@
 		"eslint-plugin-svelte": "^3.24.1",
 		"formsnap": "^2.1.0",
 		"globals": "^17.14.0",
-		"mdsvex": "^0.12.8",
+		"mdsvex": "^1.0.1",
 		"mermaid": "^12.3.0",
 		"playwright": "^1.65.1",
 		"prettier": "^3.10.1",
