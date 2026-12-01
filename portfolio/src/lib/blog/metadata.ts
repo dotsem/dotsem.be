@@ -48,5 +48,12 @@ export const blogsMetadata: BlogMetadata[] = [
 		labels: ['linux', 'tiling window manager', 'niri'],
 		date: '2026-03-17',
 		updated: '2026-03-17'
+	},
+	{
+		slug: 'my-homelab-it-all-started-with-a-laptop-in-a-dusty-corner',
+		image: '/blog/my-homelab-it-all-started-with-a-laptop-in-a-dusty-corner/homelab.webp',
+		labels: [],
+		date: '2026-12-01',
+		updated: '2026-12-01'
 	}
 ];

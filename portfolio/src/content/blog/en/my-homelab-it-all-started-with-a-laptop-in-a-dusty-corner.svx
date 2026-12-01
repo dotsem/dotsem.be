@@ -1,0 +1,92 @@
+---
+title: my homelab - it all started with a laptop in a dusty corner
+description: How my homelab started on an old laptop in a dorm room and grew into 3 Proxmox nodes, a NixOS setup, a router on a Dell laptop and a server rack made of Lego.
+---
+
+<script>
+  import Image from '#lib/components/Image.svelte';
+</script>
+
+## The self-hosting drug
+
+I wanted to dive into the self hosting world.
+At school we self host a lot, so i figured, why not do it at home too?
+
+It especially started with GoStrategy, as it needed an actual server to be hosted, and I was not going to pay for a VPS!
+
+## Dusty laptop
+
+Of course you need a server, what we define as a server is very broad, it can be a laptop, a desktop, a raspberry pi, etc.
+I had an old laptop laying around, 8GB of RAM, a 256GB SATA SSD & a 4 core 7th gen i5 CPU.
+
+I ran the server from my dorm room, leaning against the wall next to the router.
+
+<Image src="dusty-laptop.jpg" alt="Laptop positioned in the corner of my dorm room" width="100%" />
+
+By the time this picture was taken, I already had a second node running on a thinkcenter M710q.
+I also had an orange Pi running Tailscale for a failover whenever the power cut & my laptop didn't want to turn on (if).
+
+## Fortnite
+
+Huh, what does Fortnite have to do with self hosting?
+Well, me (trying to) being ironic, I decided to mandate a Fortnite themed naming scheme for my server.
+My first server was called "Battle Bus", the second one you see was called "Reboot-van".
+
+All my LXCs & VMs (except adguard home) where also named after Fortnite locations.
+
+## Proxmox
+
+You probably also noticed the Proxmox stickers on my nodes.
+Because I wanted to work with the real deal, I decided to install Proxmox VE on my nodes.
+
+The setup wasn't that difficult as people said, but I'm used to getting my hands dirty.
+There is no app store (hello community scripts), where you can just click a button & install anything on your server; 
+but that wasn't the plan, I wanted to configure it on my own.
+
+## NixOS
+
+I looked into only using NixOS on my server, but proxmox VE is just a better choice for self hosting.
+Nobody could stop me from using NixOS for my LXCs & VMs :)
+
+One issue I had was that I didn't have the luxury of a backup server, after all I had 512GB of storage shared over my 2 nodes.
+My biggest nightmare was loosing my server configs and having to do it all over again.
+
+I actually had this with my first LXC I set up (debian 13). I had written everything (or so I thought) in a google doc.
+Then something went wrong and I had to reconfigure the LXC, but I had forgotten some commands, that was the moment I decided to double down on NixOS.
+
+## Power on AC
+
+My laptop was always plugged in, so I thought it was working fine, until the power cut one day.
+When the power came back, my Lenovo thinkcenter powered back on, but my laptop didn't. 
+I then realized that my laptop didn't have the "power on after AC loss" feature, so I decided to migrate everything to the thinkcenter, and get my hands on a second one.
+
+## Coming home
+
+There had to be a time when my homelab would migrate from my dorm to my home.
+I first decided to do it after Christmas, but while cleaning my dorm before summer, I just Yolo'd it and took the server home.
+
+It was totally not highly available, as it took almost a week before I got everything back up & running.
+I had to configure my own router, split everything up in its own subnet and fight with a split brain issue.
+
+## Laptop as a router
+
+My previous router was an orange PI running OpenWRT, but it had some issues and it was hard to configure.
+I really wanted to switch to OPNsense, but that wouldn't run on an orange PI. 
+Luckily I got my hands on a Dell Latitude E7470, which I de-batteried and installed OPNsense on it (on proxmox).
+The reason i de-batteried it is because I didn't want to risk it burning my house down, as the laptop would be running 24/7.
+
+## Lego server rack
+
+I wanted a server rack, but didn't want to spend a lot of money on it, so I decided to build one out of lego.
+I gave it a nice, but accessible design, so I could easily swap out my nodes if needed.
+
+One of the benefits is that you just need lego to upgrade it
+
+<Image src="homelab.webp" alt="Lego server rack" width="100%" />
+
+## Conclusion
+
+I'm still improving my homelab and learning new things.
+I think I took a rather interesting approach to self hosting, which may made a bit more difficult.
+
+Would I've done it differently if I had the chance? Probably, but I don't regret it.

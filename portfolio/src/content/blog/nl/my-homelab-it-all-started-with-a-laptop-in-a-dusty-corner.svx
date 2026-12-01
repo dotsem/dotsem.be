@@ -1,0 +1,91 @@
+---
+title: my homelab - het begon met een laptop in een stoffige hoek
+description: Hoe mijn homelab begon met een oude laptop in mijn studentenkamer en uitgroeide tot 3 Proxmox-nodes, een NixOS-setup, een router op een Dell-laptop en een serverrack van Lego.
+---
+
+<script>
+  import Image from '#lib/components/Image.svelte';
+</script>
+
+## De zelfhosting-verslaving
+
+Ik wilde me verdiepen in de wereld van zelfhosting.
+Op school hosten we veel zelf, dus ik dacht: waarom zou ik het thuis niet ook doen?
+
+Het begon vooral met GoStrategy. Dat had een echte server nodig om gehost te worden, en ik ging geen VPS betalen!
+
+## Stoffige laptop
+
+Natuurlijk heb je een server nodig. Wat we als server beschouwen is heel breed: het kan een laptop zijn, een desktop, een Raspberry Pi, enzovoort.
+Ik had een oude laptop rondslingeren, met 8GB RAM, een 256GB SATA SSD en een 4-core 7e generatie i5-processor.
+
+Ik draaide de server vanuit mijn kamer in het studentenhuis, leunend tegen de muur naast de router.
+
+<Image src="dusty-laptop.jpg" alt="Laptop in de hoek van mijn kamer in het studentenhuis" width="100%" />
+
+Toen deze foto werd gemaakt, draaide ik al een tweede node op een ThinkCentre M710q.
+Daarnaast had ik een Orange Pi die Tailscale draaide als failover, voor het geval de stroom uitviel en mijn laptop niet wilde opstarten (als).
+
+## Fortnite
+
+Huh, wat heeft Fortnite met zelfhosting te maken?
+Nou, half ironisch, besloot ik dat mijn servers een Fortnite-thema naamgeving moesten krijgen.
+Mijn eerste server heette "Battle Bus", de tweede die je ziet heette "Reboot-van".
+
+Alle LXC's & VM's (behalve AdGuard Home) zijn ook vernoemd naar Fortnite-locaties.
+
+## Proxmox
+
+Je hebt waarschijnlijk ook de Proxmox-stickers op mijn nodes gezien.
+Omdat ik met het echte werk wilde werken, heb ik besloten Proxmox VE op mijn nodes te installeren.
+
+De installatie was niet zo moeilijk als mensen zeiden, maar ik ben gewend om mijn handen vuil te maken.
+Er is geen app store (hallo community scripts) waar je met één klik iets op je server installeert; maar dat was niet het plan, ik wilde het zelf configureren.
+
+## NixOS
+
+Ik heb overwogen om alleen NixOS op mijn server te gebruiken, maar Proxmox VE is gewoon de betere keuze voor zelfhosting.
+Niemand kon me tegenhouden om NixOS te gebruiken voor mijn LXC's & VM's :)
+
+Een probleem was dat ik geen luxe had van een back-upserver; ik had namelijk 512GB opslag verdeeld over mijn 2 nodes.
+Mijn grootste nachtmerrie was het verliezen van mijn serverconfiguraties en alles opnieuw moeten doen.
+
+Dat overkwam me al met de eerste LXC die ik instelde (Debian 13). Ik had alles (dacht ik) in een Google Doc geschreven.
+Toen ging er iets mis en moest ik de LXC opnieuw configureren, maar ik was een paar commando's vergeten. Op dat moment besloot ik om er helemaal voor te gaan met NixOS.
+
+## Power on AC
+
+Mijn laptop was altijd aangesloten, dus ik dacht dat alles prima werkte, tot de stroom een keer uitviel.
+Toen de stroom terugkwam, startte mijn Lenovo ThinkCentre weer op, maar mijn laptop niet.
+Ik realiseerde me dat mijn laptop de functie "power on after AC loss" niet had. Dus besloot ik alles naar de ThinkCentre te verhuizen en een tweede exemplaar te bemachtigen.
+
+## Thuiskomen
+
+Er moest een moment komen waarop mijn homelab zou verhuizen van de studentenkamer naar mijn huis.
+Ik wilde het eerst na Kerstmis doen, maar tijdens het schoonmaken van mijn kamer voor de zomer heb ik het gewoon geYolo'd en de server mee naar huis genomen.
+
+Het was allesbehalve highly available, want het duurde bijna een week voordat alles weer draaide.
+Ik moest mijn eigen router configureren, alles in een eigen subnet splitsen en vechten met een split-brain-probleem.
+
+## Laptop als router
+
+Mijn vorige router was een Orange Pi met OpenWRT, maar die had wat problemen en was lastig te configureren.
+Ik wilde graag overstappen naar OPNsense, maar dat draait niet op een Orange Pi.
+Gelukkig kwam ik aan een Dell Latitude E7470, die ik van zijn accu ontdaan heb en waarop ik OPNsense heb geïnstalleerd (op Proxmox).
+De reden dat ik de accu heb verwijderd: ik wilde het risico niet lopen dat hij mijn huis in brand zou steken, omdat de laptop 24/7 zou draaien.
+
+## Lego-serverrack
+
+Ik wilde een serverrack, maar ik wilde er niet veel geld aan uitgeven, dus besloot ik er een van Lego te bouwen.
+Ik heb er een mooi maar toegankelijk ontwerp voor gemaakt, zodat ik mijn nodes makkelijk kon vervangen als dat nodig was.
+
+Een van de voordelen is dat je alleen Lego nodig hebt om het uit te breiden.
+
+<Image src="homelab.webp" alt="Lego-serverrack" width="100%" />
+
+## Conclusie
+
+Ik ben nog steeds mijn homelab aan het verbeteren en nieuwe dingen aan het leren.
+Ik denk dat ik een nogal interessante aanpak van zelfhosting heb gekozen, die het misschien wat moeilijker maakt.
+
+Zou ik het anders doen als ik de kans had? Waarschijnlijk wel, maar ik heb er geen spijt van.
