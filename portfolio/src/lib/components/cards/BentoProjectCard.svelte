@@ -14,9 +14,12 @@
 	}
 
 	let { project, variant = 'normal' }: Props = $props();
+	let isHovered = $state(false);
 </script>
 
 <a
+	onmouseenter={() => (isHovered = true)}
+	onmouseleave={() => (isHovered = false)}
 	href={resolve(i18n.resolveRoute('/projects/' + project.slug, getLocale()))}
 	class="group block h-full w-full text-inherit no-underline"
 >
@@ -50,7 +53,7 @@
 		<div
 			class="flex min-w-0 flex-1 flex-col gap-2 {variant === 'wide' ? 'flex-col-reverse pb-8' : ''}"
 		>
-			<ScrollingLangList languages={project.languages} class="px-6" />
+			<ScrollingLangList languages={project.languages} active={isHovered} class="px-6" />
 
 			<Card.Header class="flex w-full flex-col gap-2 overflow-hidden pb-2">
 				<Card.Title
