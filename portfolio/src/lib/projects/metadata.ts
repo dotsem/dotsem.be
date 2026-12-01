@@ -87,7 +87,7 @@ export const projectsMetadata: ProjectMetadata[] = [
 		slug: 'philips-ble-robot',
 		image: '/projects/philips-ble-robot/logo.webp',
 		languages: ['cpp', 'dart', 'flutter'],
-		highlighted: 2,
+		highlighted: false,
 		category: 'school',
 		repo: ['dotsem/Philips-BLE-Robot-App', 'dotsem/Philips-BLE-Robot-Code'],
 		status: ProjectStatus.Finished
@@ -96,7 +96,7 @@ export const projectsMetadata: ProjectMetadata[] = [
 		slug: 'portfolio',
 		image: '/projects/portfolio/logo.webp',
 		languages: ['ts', 'svelte', 'tailwind', 'figma'],
-		highlighted: 5,
+		highlighted: false,
 		category: 'personal',
 		repo: 'dotsem/dotsem.be',
 		status: ProjectStatus.YouAreLookingAtIt
@@ -105,7 +105,7 @@ export const projectsMetadata: ProjectMetadata[] = [
 		slug: 'vex-v5-robotics',
 		image: '/projects/vex-v5-robotics/robot-2024.webp',
 		languages: ['cpp'],
-		highlighted: false,
+		highlighted: 4,
 		status: ProjectStatus.Finished,
 		repo: 'dotsem/over-under_mark-e',
 		category: 'school'
@@ -184,7 +184,7 @@ export const projectsMetadata: ProjectMetadata[] = [
 		slug: 'homelab',
 		image: '/projects/homelab/logo.webp',
 		languages: ['proxmox', 'nixos', 'linux'],
-		highlighted: false,
+		highlighted: 5,
 		status: ProjectStatus.InProgress,
 		category: 'personal',
 		repo: 'dotsem/nix-config'
