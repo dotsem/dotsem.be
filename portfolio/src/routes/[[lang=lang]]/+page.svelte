@@ -7,6 +7,7 @@
 	import * as m from '#lib/paraglide/messages.js';
 	import BgImage from '#lib/assets/bg-dark.webp';
 	import ImageDivider from '#lib/components/ImageDivider.svelte';
+	import ProjectDock from '#lib/components/ProjectDock.svelte';
 	import AboutMe from '#lib/components/AboutMe.svelte';
 	import EntryAnimation from '#lib/components/EntryAnimation.svelte';
 	import { Button } from '#lib/components/ui/button/index.ts';
@@ -87,6 +88,7 @@
 {/snippet}
 
 <main>
+	<ProjectDock projects={highlightedProjects.slice(0, 8)} />
 	<Hero />
 	<section class="py-16">
 		<Profile />
