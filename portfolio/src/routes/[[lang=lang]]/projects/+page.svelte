@@ -1,9 +1,6 @@
 <script lang="ts">
 	import Seo from '#lib/components/Seo.svelte';
 	import ContributionCard from '#lib/components/cards/ContributionCard.svelte';
-	import PageSectionIndicator, {
-		type SectionItem
-	} from '#lib/components/PageSectionIndicator.svelte';
 	import { contributions, sortProjectsByHighlight } from '#lib/projects/index.ts';
 	import * as m from '#lib/paraglide/messages.js';
 	import { onMount } from 'svelte';
@@ -31,29 +28,6 @@
 	const diProjects = $derived(projects.filter((p) => p.category === 'di'));
 	const schoolProjects = $derived(projects.filter((p) => p.category === 'school'));
 
-	const sections = $derived<SectionItem[]>([
-		{
-			id: 'personal',
-			label: m.projects_section_personal(),
-			icon: 'fa-solid fa-laptop-code'
-		},
-		{
-			id: 'di',
-			label: m.projects_section_di(),
-			icon: 'fa-solid fa-lightbulb'
-		},
-		{
-			id: 'school',
-			label: m.projects_section_school(),
-			icon: 'fa-solid fa-graduation-cap'
-		},
-		{
-			id: 'open-source',
-			label: m.projects_section_opensource(),
-			icon: 'fa-brands fa-github'
-		}
-	]);
-
 	onMount(() => {
 		fetch(`/api/projects/versions?lang=${getLocale()}`)
 			.then((res) => {
@@ -72,8 +46,6 @@
 </script>
 
 <Seo title={m.projects_title()} description={m.projects_description()} />
-
-<PageSectionIndicator {sections} />
 
 <div class="relative container mx-auto space-y-20 px-4 py-10">
 	<header class="mb-12 space-y-3 text-center">

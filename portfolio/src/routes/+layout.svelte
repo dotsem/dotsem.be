@@ -99,7 +99,7 @@
 
 <Toaster />
 
-<div class="flex min-h-screen flex-col">
+<div class="flex min-h-screen flex-col max-[900px]:pb-20">
 	<Navbar />
 	<main class="flex-1 pt-16">{@render children()}</main>
 	<div style="display:none">

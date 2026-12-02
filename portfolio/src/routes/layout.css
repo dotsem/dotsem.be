@@ -37,7 +37,7 @@ body {
 }
 
 * {
-	/* navbar height (64px) + 8px padding */
+	/* floating navbar: 6px offset + 48px height + 16px gap */
 	scroll-padding-top: 70px;
 }
 

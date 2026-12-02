@@ -2,7 +2,6 @@
 	import type { Snippet, Component as SvelteComponent } from 'svelte';
 	import TableOfContents from '#lib/components/content-pages/layout/TableOfContents.svelte';
 	import HardHat from '@lucide/svelte/icons/hard-hat';
-	import { navbar } from '#lib/navbar.svelte.ts';
 
 	interface Props {
 		headers: Array<{ level: number; text: string; id: string }>;
@@ -24,9 +23,7 @@
 		children
 	}: Props = $props();
 
-	const stickyClass = $derived(
-		`lg:sticky transition-[top] duration-300 ease-in-out ${navbar.visible ? 'top-24' : 'top-8'}`
-	);
+	const stickyClass = 'lg:sticky top-24';
 </script>
 
 <!-- main layout content with sidebars -->

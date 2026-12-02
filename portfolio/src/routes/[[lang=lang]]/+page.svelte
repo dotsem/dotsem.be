@@ -9,9 +9,6 @@
 	import ImageDivider from '#lib/components/ImageDivider.svelte';
 	import AboutMe from '#lib/components/AboutMe.svelte';
 	import EntryAnimation from '#lib/components/EntryAnimation.svelte';
-	import PageSectionIndicator, {
-		type SectionItem
-	} from '#lib/components/PageSectionIndicator.svelte';
 	import { Button } from '#lib/components/ui/button/index.ts';
 	import { i18n } from '#lib/i18n.ts';
 	import { getLocale } from '#lib/paraglide/runtime.js';
@@ -52,34 +49,6 @@
 				.filter((p) => p.highlighted !== undefined && p.highlighted !== false)
 		)
 	);
-
-	const sections = $derived<SectionItem[]>([
-		{
-			id: 'hero',
-			label: 'Home',
-			icon: 'fa-solid fa-house'
-		},
-		{
-			id: 'profile',
-			label: m.navbar_profile(),
-			icon: 'fa-solid fa-user'
-		},
-		{
-			id: 'projects',
-			label: m.navbar_projects(),
-			icon: 'fa-solid fa-code'
-		},
-		{
-			id: 'about-me',
-			label: m.navbar_aboutme(),
-			icon: 'fa-solid fa-address-card'
-		},
-		{
-			id: 'contact',
-			label: m.navbar_contact(),
-			icon: 'fa-solid fa-envelope'
-		}
-	]);
 </script>
 
 <Seo
@@ -118,7 +87,6 @@
 {/snippet}
 
 <main>
-	<PageSectionIndicator {sections} />
 	<Hero />
 	<section class="py-16">
 		<Profile />

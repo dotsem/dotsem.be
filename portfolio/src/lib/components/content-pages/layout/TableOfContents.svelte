@@ -66,11 +66,9 @@
 		const element = document.getElementById(id);
 		if (!element) return;
 
-		// Scrolling down hides the navbar (sidebars then sit at top-8 = 32px), scrolling up
-		// shows it (top-24 = 96px). A fixed scroll-padding would leave a gap in the first case.
+		// matches the sticky sidebar offset (top-24 = 96px)
 		const top = element.getBoundingClientRect().top + window.scrollY;
-		const offset = top > window.scrollY ? 32 : 96;
-		window.scrollTo({ top: top - offset, behavior: scrollBehavior() });
+		window.scrollTo({ top: top - 96, behavior: scrollBehavior() });
 	}
 </script>
 
