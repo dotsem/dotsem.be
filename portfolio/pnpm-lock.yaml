@@ -31,8 +31,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@inlang/paraglide-js':
-        specifier: ^3.2.2
-        version: 3.2.2(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0))
+        specifier: ^3.5.0
+        version: 3.5.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0))
       '@internationalized/date':
         specifier: ^3.12.4
         version: 3.12.4
@@ -685,8 +685,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@inlang/paraglide-js@3.2.2':
-    resolution: {integrity: sha512-YoQ2aHmzSgC+yfUgKwcJew3F0lFfwLJsriGCbwQHiJfjKGNjhQnbRr0OXoxsy2ulY2/gK8vYpiphuTv2J0wf5Q==}
+  '@inlang/paraglide-js@3.5.0':
+    resolution: {integrity: sha512-/Fu9qVrlUWBnN8l0IRqXJ+rlay8/KsL5sDkLTiM0rMhKW+HgFPaumDZUNwiC3UrHN6KoGoALFa3wlRYr99Wt1g==}
     hasBin: true
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
@@ -1882,6 +1882,10 @@ packages:
 
   dompurify@3.4.17:
     resolution: {integrity: sha512-B/pSlYVHQ58kqISD/yDjuJ1yfzI34m1gF4lAod2bwSRhiN4K5Cl3H8Af7hqB2PmTL911tdEudnnXn5FnhRoz0w==}
+
+  dotenv@16.6.1:
+    resolution: {integrity: sha512-uBq4egWHTcTt33a72vpSG0z3HnPuIl6NqYcTrKEg2azoEyl2hpW0zqlxysq2pK9HlDIHyHyakeYaYnSAwd8bow==}
+    engines: {node: '>=12'}
 
   effect@3.22.4:
     resolution: {integrity: sha512-RNshu7AXVxxDh6aS4lothhJ+QoZ4xSykbWNaaVdvDN72RMyVwhCGdALkyl1TbEydgAmRIdD1eTyJqBUGwSBGDA==}
@@ -3307,15 +3311,17 @@ snapshots:
   '@img/sharp-win32-x64@0.35.6':
     optional: true
 
-  '@inlang/paraglide-js@3.2.2(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0))':
+  '@inlang/paraglide-js@3.5.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0))':
     dependencies:
       '@inlang/recommend-sherlock': 0.2.1
       '@inlang/sdk': 4.2.0
       commander: 11.1.0
       consola: 3.4.0
+      dotenv: 16.6.1
       jiti: 2.7.0
       json5: 2.2.3
       magic-string: 0.30.21
+      semver: 7.8.6
       unplugin: 2.3.11
       urlpattern-polyfill: 10.1.0
       valibot: 1.5.0(typescript@6.0.3)
@@ -4462,6 +4468,8 @@ snapshots:
     optionalDependencies:
       '@types/trusted-types': 2.0.7
 
+  dotenv@16.6.1: {}
+
   effect@3.22.4:
     dependencies:
       '@standard-schema/spec': 1.1.0
@@ -5245,7 +5253,7 @@ snapshots:
       postcss: 8.5.32
       postcss-scss: 4.0.9(postcss@8.5.32)
       postcss-selector-parser: 7.1.7
-      semver: 7.8.5
+      semver: 7.8.6
     optionalDependencies:
       svelte: 5.60.2(@typescript-eslint/types@8.74.0)
 
