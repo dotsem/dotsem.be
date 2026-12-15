@@ -211,6 +211,15 @@ export const projectsMetadata: ProjectMetadata[] = [
 
 export const contributions: Contribution[] = [
 	{
+		title: 'fix(comment): find existing comment beyond first 30',
+		repo: 'getsentry/coverage-action',
+		prUrl: 'https://github.com/getsentry/coverage-action/pull/128',
+		description:
+			"GitHub's list-comments API returns 30 comments per page by default, oldest first. If the coverage comment was first posted after a PR already had 30+ comments, it was never found on page 1, so every later run created another duplicate. Comments created within the first 30 are unaffected, so this is rare: it needs the coverage job to first comment late, e.g. CI skipped on drafts, the workflow added to a long-running PR, or the comment deleted on a busy PR.",
+		status: 'merged',
+		languages: ['ts']
+	},
+	{
 		title: 'fix mouse interactions being limited to LMB',
 		repo: 'VimYoung/Spell',
 		prUrl: 'https://github.com/VimYoung/Spell/pull/33',
