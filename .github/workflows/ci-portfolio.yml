@@ -7,34 +7,40 @@ on:
       - "portfolio/**"
       - "!portfolio/**.md"
       - "!portfolio/**.mmd"
+      - ".github/workflows/ci-portfolio.yml"
   pull_request:
     branches: ["**"]
     paths:
       - "portfolio/**"
       - "!portfolio/**.md"
       - "!portfolio/**.mmd"
+      - ".github/workflows/ci-portfolio.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   check-n-build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     defaults:
       run:
         working-directory: portfolio
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7
-
-      - uses: pnpm/action-setup@v6
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          version: 11
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 22
-          cache: "pnpm"
-          cache-dependency-path: portfolio/pnpm-lock.yaml
+          persist-credentials: false
 
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
+      - name: Setup Node & pnpm deps
+        uses: dotactions/node/setup@3d0b68bf384f1f49884ea691ae7a203b570618a2 # v0.2.0
+        with:
+          node-version-file: .nvmrc
+          working-directory: portfolio
 
       - name: Check formatting & linting
         run: pnpm lint
